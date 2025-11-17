@@ -8,7 +8,7 @@
 
 ###### " Disclaimer:-This data between 2018 to 2022 in INDIA only "
 
-![Intro GUI](https://github.com/JANGAMBALACHANDRAMOHANREDDY/phonepay-pulse-data-visulaization.git)
+(https://github.com/JANGAMBALACHANDRAMOHANREDDY/phonepay-pulse-data-visulaization.git)
 <img width="1886" height="885" alt="image" src="https://github.com/user-attachments/assets/400c50b7-fbb7-472e-824e-0042c3a967c9" />
 
 
